@@ -3,7 +3,7 @@
 
 Installation in Windows can be a bit tricky, hence this installation program using InnoSetup.
 
-WildMIDI is installed as 64-bit program in <tt>C:\Program Files\WildMIDI</tt><br />Sources were got from: https://github.com/Mindwerks/wildmidi/releases/download/wildmidi-0.4.5/wildmidi-0.4.5-win64.zip 
+WildMIDI is installed as 32-bit program in <tt>C:\Program Files (x86)\WildMIDI</tt><br />Sources were got from: https://github.com/Mindwerks/wildmidi/releases/download/wildmidi-0.4.5/wildmidi-0.4.5-win32.zip 
 
 Sound patches are installed in <tt>C:\ProgramData\FreePats</tt><br />Sources were got from: https://github.com/feross/freepats/archive/refs/heads/master.zip
 
