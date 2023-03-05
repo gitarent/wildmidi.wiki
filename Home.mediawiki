@@ -1,0 +1,5 @@
+== Installation of wildmidi & freepats==
+'''wildmidi''' is a midiplayer / conversion tool that use Gravis Utrasound sound patches to create audio.
+
+Installation in windows can be a bit tricky, hence this installation program using Inno Setup.
+
