@@ -1,4 +1,4 @@
-== Installation of WildMIDI 0.4.5 with FreePats==
+== Installation of WildMIDI 0.4.5 with FreePats on Windows 11 ==
 '''wildmidi''' is a midiplayer / conversion tool that use Gravis Utrasound sound patches to create audio.
 
 Installation in Windows can be a bit tricky, hence this installation program using InnoSetup.
