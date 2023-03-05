@@ -1,9 +1,11 @@
-== Installation of WildMIDI & FreePats==
+== Installation of WildMIDI 0.4.5 with FreePats==
 '''wildmidi''' is a midiplayer / conversion tool that use Gravis Utrasound sound patches to create audio.
 
 Installation in Windows can be a bit tricky, hence this installation program using InnoSetup.
 
 WildMIDI is installed as 64-bit program in <tt>C:\Program Files\WildMIDI</tt>
+Sources were got from: https://github.com/Mindwerks/wildmidi/releases/download/wildmidi-0.4.5/wildmidi-0.4.5-win64.zip 
+
 Sound patches are installed in <tt>C:\ProgramData\FreePats</tt>
 
 
