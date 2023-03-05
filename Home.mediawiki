@@ -7,3 +7,11 @@ WildMIDI is installed as 64-bit program in <tt>C:\Program Files\WildMIDI</tt><br
 
 Sound patches are installed in <tt>C:\ProgramData\FreePats</tt><br />Sources were got from: https://github.com/feross/freepats/archive/refs/heads/master.zip
 
+Test wildmidi:
+ wildmidi -c c:\Program Files (x86)\WildMIDI\wildmidi.cfg -t
+
+To play a midi file:
+ wildmidi -c c:\Program Files (x86)\WildMIDI\wildmidi.cfg MyMidiFile.mid 
+
+To convert a midi file to wave:
+ wildmidi -c c:\Program Files (x86)\WildMIDI\wildmidi.cfg MyMidiFile.mid -o MyWaveFile.wav
